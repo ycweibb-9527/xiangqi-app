@@ -1,7 +1,7 @@
 {
-  "name": "雙人象棋",
-  "short_name": "雙人象棋",
-  "description": "Android / iOS 離線同機雙人中國象棋，含完整規則引擎、中文棋譜與復盤回放",
+  "name": "雙人棋館（象棋・西洋棋）",
+  "short_name": "雙人棋館",
+  "description": "Android / iOS 離線同機雙人中國象棋與西洋棋，含完整規則引擎、棋譜與復盤回放",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

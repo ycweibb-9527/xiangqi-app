@@ -1,4 +1,4 @@
-const CACHE_NAME = 'xiangqi-app-v1';
+const CACHE_NAME = 'xiangqi-chess-app-v2';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

@@ -1,12 +1,11 @@
 import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { MoveRecord } from '../engine/types';
 import { COLORS } from '../theme/colors';
 
 interface ReplayBarProps {
   currentPly: number;
   totalPlies: number;
-  currentMove: MoveRecord | null;
+  moveSummary: string;
   isPlaying: boolean;
   maxWidth: number;
   onJump: (ply: number) => void;
@@ -18,7 +17,7 @@ interface ReplayBarProps {
 export const ReplayBar: React.FC<ReplayBarProps> = ({
   currentPly,
   totalPlies,
-  currentMove,
+  moveSummary,
   isPlaying,
   maxWidth,
   onJump,
@@ -37,10 +36,7 @@ export const ReplayBar: React.FC<ReplayBarProps> = ({
             <Text style={styles.replayTagText}>復盤</Text>
           </View>
           <Text style={styles.plyText} numberOfLines={1}>
-            {currentPly}/{totalPlies}
-            {currentMove
-              ? ` · ${currentMove.side === 'red' ? '紅' : '黑'} ${currentMove.notation}`
-              : ' · 開局'}
+            {currentPly}/{totalPlies} · {moveSummary}
           </Text>
         </View>
         <View style={styles.footerRow}>
