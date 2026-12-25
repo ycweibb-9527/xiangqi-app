@@ -36,7 +36,7 @@ export const ChessBoardView: React.FC<ChessBoardViewProps> = ({
   onSquarePress,
 }) => {
   const boardPx = squareSize * CHESS_SIZE;
-  const pieceSize = Math.round(squareSize * 0.86);
+  const pieceSize = Math.round(squareSize * 0.93);
 
   const legalSet = useMemo(() => {
     const s = new Set<string>();
