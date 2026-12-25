@@ -1,0 +1,25 @@
+{
+  "name": "雙人棋館（象棋・西洋棋）",
+  "short_name": "雙人棋館",
+  "description": "Android / iOS 離線同機雙人中國象棋與西洋棋，含完整規則引擎、棋譜與復盤回放",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1C1410",
+  "theme_color": "#1C1410",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
